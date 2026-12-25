@@ -1,0 +1,40 @@
+name: SkyForge
+version: '1.0'
+main: ru.skyforge.SkyForge
+api-version: '1.21'
+permissions:
+  skyforge.admin: { default: op }
+commands:
+  help: {}
+  spawn: {}
+  setspawn: {}
+  tpa: {}
+  tpaccept: {}
+  tpdeny: {}
+  sethome: {}
+  home: {}
+  rtp: {}
+  balance: {}
+  pay: {}
+  shop: {}
+  ah: {}
+  casino: {}
+  kit: {}
+  fly: {}
+  heal: {}
+  feed: {}
+  vanish: {}
+  rank: {}
+  items: {}
+  money: {}
+  npc: {}
+  donate: {}
+  kantik: {}
+  dshop: {}
+  bounty: {}
+  rgg: {}
+  rg: {}
+  setcase: {}
+  quest: {}
+  setnpc: {}
+  pvpzone: {}
